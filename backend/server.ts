@@ -7,7 +7,7 @@ const port = Number(process.env.PORT) || 4000;
 app.get('/health', (_req, res) => {
   res.send('ok');
 });
-
+ 
 app.get('/', async (req, res, next) => {
   try {
     const user = await prisma.user.findFirst({
